@@ -3,8 +3,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Wakely | Wake up your old leads</title>
-<meta name="description" content="Wakely texts your old enquiries, requalifies them and books them back into your diary. Built in the UK. Pay only for appointments.">
+<title>Wakely | Lead Revival for Surveyors &amp; Service Businesses</title>
+<meta name="description" content="Wakely turns old enquiries into booked appointments by text. Built in the UK for home surveyors, removals firms and service businesses. Live within 7 days, pay only for bookings.">
+<meta property="og:title" content="Wakely | Your old leads aren't dead. They're asleep.">
+<meta property="og:description" content="Lead revival by SMS for UK home surveyors and service businesses. Old enquiries, requalified and booked back in.">
+<meta property="og:image" content="vsl-poster.jpg"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,500;1,9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <script>document.documentElement.classList.add('js');if('scrollRestoration' in history)history.scrollRestoration='manual';</script>
@@ -195,6 +198,15 @@ nav.scrolled{border-color:var(--line);box-shadow:0 8px 24px -18px rgba(14,27,51,
 .points p{color:var(--muted)}
 .points strong{color:var(--ink)}
 
+/* surveyor spotlight */
+.spot{display:grid;grid-template-columns:1.5fr 1fr;gap:44px;align-items:center;padding:48px;background:linear-gradient(135deg,#fff 0%,#FFF7EC 100%)}
+.spot-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.spot-tags span{font-size:.8rem;font-weight:600;padding:7px 12px;border-radius:999px;background:#fff;color:var(--navy);box-shadow:inset 0 0 0 1px var(--line)}
+.spot-stats{display:grid;gap:12px}
+.spot-stats div{background:#fff;border-radius:16px;padding:18px 20px;box-shadow:var(--sh-1),inset 0 0 0 1px var(--line-2)}
+.spot-stats b{display:block;font-family:"Fraunces",serif;font-weight:500;font-size:1.7rem;color:var(--navy);line-height:1.1}
+.spot-stats span{font-size:.9rem;color:var(--muted)}
+@media(max-width:860px){.spot{grid-template-columns:1fr;padding:30px 22px;gap:26px}}
 /* steps */
 .steps{position:relative}
 .steps::before{content:"";position:absolute;top:58px;left:12%;right:12%;height:2px;background:repeating-linear-gradient(90deg,#EBC9A0 0 8px,transparent 8px 16px);z-index:0}
@@ -425,6 +437,8 @@ footer{padding:60px 0 40px;color:var(--muted);font-size:.9rem}
     <symbol id="i-spark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 16l.7 2 2 .7-2 .7L19 21.4l-.7-2-2-.7 2-.7z"/></symbol>
     <symbol id="i-car" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 16v-3.5L6 7h12l2 5.5V16"/><path d="M3 16h18v2.5H3z"/><circle cx="7.5" cy="13" r=".6"/><circle cx="16.5" cy="13" r=".6"/></symbol>
     <symbol id="i-key" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="15" r="4.5"/><path d="M11.2 11.8L20 3M16.5 6.5l2.5 2.5M14 9l2 2"/></symbol>
+    <symbol id="i-survey" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l7-6 7 6"/><path d="M5 9.5V19h7"/><circle cx="17" cy="16" r="3.2"/><path d="M19.4 18.4L21.5 20.5"/></symbol>
+    <symbol id="i-truck" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 6.5h11v10h-11z"/><path d="M13.5 10h4l3 3.5v3h-7"/><circle cx="6.5" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></symbol>
     <symbol id="i-tick" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></symbol>
   </defs>
 </svg>
@@ -435,6 +449,7 @@ footer{padding:60px 0 40px;color:var(--muted);font-size:.9rem}
     <div class="nav-links">
       <a href="index.html" class="active">Home</a>
       <a href="#how">How it works</a>
+      <a href="surveyors.html">Surveyors</a>
       <a href="industries.html">Industries</a>
       <a href="results.html">Client results</a>
       <a href="#pricing">Pricing</a>
@@ -455,11 +470,11 @@ footer{padding:60px 0 40px;color:var(--muted);font-size:.9rem}
     <!-- floating proof cards -->
     <div class="floater f1 float-in" data-depth="18">
       <div class="av" style="background:linear-gradient(135deg,#8BA3D9,#5B74B3)">SM</div>
-      <div><b>Sarah M. replied</b><small>"Yes, we're still thinking about it!"</small></div>
+      <div><b>Sarah M. replied</b><small>"Yes, we're still buying!"</small></div>
     </div>
     <div class="floater f2 float-in" data-depth="26">
       <div class="av" style="background:var(--sun)"><svg width="18" height="18"><use href="#i-cal"/></svg></div>
-      <div><b>Appointment booked <span class="pill">New</span></b><small>Design visit · Sat 10:00</small></div>
+      <div><b>Appointment booked <span class="pill">New</span></b><small>Level 2 survey · Thu 10:00</small></div>
     </div>
     <div class="floater f3 float-in" data-depth="14">
       <small>Old list, example campaign</small>
@@ -469,11 +484,11 @@ footer{padding:60px 0 40px;color:var(--muted);font-size:.9rem}
     </div>
     <div class="floater f4 float-in" data-depth="22">
       <div class="av" style="background:linear-gradient(135deg,#7CC7A2,#2E9466)">JD</div>
-      <div><b>James D. replied</b><small>"Saturday morning works"</small></div>
+      <div><b>James D. replied</b><small>"Can you do a Level 3?"</small></div>
     </div>
 
     <div class="hero-copy">
-      <div class="badge-uk"><span class="flag-uk"></span>Built in the UK, for service businesses</div>
+      <div class="badge-uk"><span class="flag-uk"></span>Built in the UK for surveyors &amp; service businesses</div>
       <h1>Your old leads aren't dead.<br>They're <em class="sunny">asleep.</em></h1>
       <p class="lead">Wakely texts your old enquiries and unsold quotes, finds out who's still interested, and books them straight back into your diary. You only pay for the appointments.</p>
       <div class="hero-ctas">
@@ -482,7 +497,7 @@ footer{padding:60px 0 40px;color:var(--muted);font-size:.9rem}
       </div>
       <div class="hero-note">
         <span><svg width="15" height="15"><use href="#i-tick"/></svg>No upfront cost</span>
-        <span><svg width="15" height="15"><use href="#i-tick"/></svg>Live in under 14 days</span>
+        <span><svg width="15" height="15"><use href="#i-tick"/></svg>Live within 7 days</span>
         <span><svg width="15" height="15"><use href="#i-tick"/></svg>No new ad spend</span>
       </div>
     </div>
@@ -538,14 +553,34 @@ footer{padding:60px 0 40px;color:var(--muted);font-size:.9rem}
       <div class="ledger">
         <div class="ledger-in">
           <div class="ledger-top"><span><b>Old enquiries</b> · last 18 months</span><span>1,912 contacts</span></div>
-          <div class="row"><span>Mark T.</span><span>Solar quote · Mar</span><span class="st woke">Booked</span><span class="peek">Survey booked · Tue 14:00</span></div>
-          <div class="row"><span>Priya S.</span><span>Invisalign · Jan</span><span class="st hot">Replied</span><span class="peek">"Do you offer payment plans?"</span></div>
-          <div class="row sleep"><span>Helen R.</span><span>Kitchen · Nov</span><span class="st">No contact</span><span class="go">Wake up →</span><span class="peek">Last contacted 11 months ago</span></div>
-          <div class="row"><span>David K.</span><span>Valuation · Feb</span><span class="st woke">Booked</span><span class="peek">Valuation booked · Wed 18:00</span></div>
-          <div class="row sleep"><span>Amira B.</span><span>Extension · Dec</span><span class="st">No contact</span><span class="go">Wake up →</span><span class="peek">Quote sent, never followed up</span></div>
-          <div class="row"><span>Tom W.</span><span>Windows · Apr</span><span class="st hot">Replied</span><span class="peek">"Can you come Saturday?"</span></div>
+          <div class="row"><span>Mark T.</span><span>Level 2 survey · Mar</span><span class="st woke">Booked</span><span class="peek">Level 2 booked · Thu 10:00</span></div>
+          <div class="row"><span>Priya S.</span><span>Level 3 quote · Jan</span><span class="st hot">Replied</span><span class="peek">"Is a Level 3 worth it on a 1930s semi?"</span></div>
+          <div class="row sleep"><span>Helen R.</span><span>Level 2 + valuation · Nov</span><span class="st">No contact</span><span class="go">Wake up →</span><span class="peek">Sale fell through, never followed up</span></div>
+          <div class="row"><span>David K.</span><span>Removals quote · Feb</span><span class="st woke">Booked</span><span class="peek">Home visit booked · Wed 18:00</span></div>
+          <div class="row sleep"><span>Amira B.</span><span>Level 3 quote · Dec</span><span class="st">No contact</span><span class="go">Wake up →</span><span class="peek">Bought lead, called once</span></div>
+          <div class="row"><span>Tom W.</span><span>Kitchen quote · Apr</span><span class="st hot">Replied</span><span class="peek">"Can you come Saturday?"</span></div>
           <div class="ledger-foot"><span>Waiting to be woken up</span><b>1,640</b></div>
         </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SURVEYOR SPOTLIGHT ================= -->
+<section style="padding-top:10px">
+  <div class="wrap">
+    <div class="card spot reveal">
+      <div>
+        <span class="kicker">Spotlight · Home surveyors</span>
+        <h2 style="margin:14px 0 16px">Survey quotes go quiet. Buyers don't stop moving.</h2>
+        <p class="lead" style="font-size:1.05rem">When a sale falls through, the buyer usually finds another house within months, and needs a survey all over again. We text your old quote requests at the right moment and book them straight into your surveyors' diaries.</p>
+        <div class="spot-tags"><span>Level 2 surveys</span><span>Level 2 with valuation</span><span>Level 3 building surveys</span><span>Bought &amp; website leads</span></div>
+        <a href="surveyors.html" class="btn btn-navy" style="margin-top:26px">See how it works for surveyors <span class="arr">→</span></a>
+      </div>
+      <div class="spot-stats">
+        <div><b>Pay per</b><span>booked survey, not per text</span></div>
+        <div><b>7 days</b><span>from signed to first texts out</span></div>
+        <div><b>0</b><span>extra lead spend needed</span></div>
       </div>
     </div>
   </div>
@@ -574,7 +609,7 @@ footer{padding:60px 0 40px;color:var(--muted);font-size:.9rem}
     <div class="reveal">
       <div class="phone-wrap">
         <div class="phone"><div class="screen" id="homeScreen">
-          <div class="screen-head"><b>Brightline Kitchens</b>Text message · Today</div>
+          <div class="screen-head"><b>Northfield Surveyors</b>Text message · Today</div>
           <div class="convo-body"></div>
         </div></div>
       </div>
@@ -599,9 +634,11 @@ footer{padding:60px 0 40px;color:var(--muted);font-size:.9rem}
   <div class="wrap">
     <div class="center reveal">
       <span class="kicker">Who it's for</span>
-      <h2>Built for businesses where one booking is worth thousands</h2>
+      <h2>Built for businesses where one booking is worth hundreds or thousands</h2>
     </div>
-    <div class="grid-3">
+    <div class="grid-4">
+      <a href="surveyors.html" class="card tilt reveal"><div class="icon"><svg><use href="#i-survey"/></svg></div><span class="tag">Home surveying</span><h3>Level 2, Level 3 &amp; valuations</h3><p>Turn quote requests and fall-throughs into booked surveys.</p><span class="more">Explore <span>→</span></span></a>
+      <a href="industries.html#removals" class="card tilt reveal d1"><div class="icon"><svg><use href="#i-truck"/></svg></div><span class="tag">Removals</span><h3>Home removals &amp; storage</h3><p>Quotes go cold while sales stall. Be there when they move.</p><span class="more">Explore <span>→</span></span></a>
       <a href="industries.html#home" class="card tilt reveal"><div class="icon"><svg><use href="#i-house"/></svg></div><span class="tag">Home improvement</span><h3>Kitchens, windows, extensions</h3><p>Unsold quotes are your biggest untapped asset.</p><span class="more">Explore <span>→</span></span></a>
       <a href="industries.html#solar" class="card tilt reveal d1"><div class="icon"><svg><use href="#i-sun"/></svg></div><span class="tag">Energy</span><h3>Solar, batteries &amp; heat pumps</h3><p>New prices and grants give old leads a fresh reason to talk.</p><span class="more">Explore <span>→</span></span></a>
       <a href="industries.html#dental" class="card tilt reveal d2"><div class="icon"><svg><use href="#i-tooth"/></svg></div><span class="tag">Dental</span><h3>Implants, Invisalign, cosmetic</h3><p>Turn "I'll think about it" into booked treatment.</p><span class="more">Explore <span>→</span></span></a>
@@ -698,7 +735,8 @@ footer{padding:60px 0 40px;color:var(--muted);font-size:.9rem}
       <details><summary>How old can the leads be?</summary><p>The fresher the better, but leads from the last one to two years often respond well. We'll tell you honestly what's worth contacting during your free audit.</p></details>
       <details><summary>Is this compliant with UK rules?</summary><p>Yes, when done properly. We check how each lead was collected, include an opt-out in every message, and work under a data processing agreement with you.</p></details>
       <details><summary>What do I need to provide?</summary><p>Your list of old enquiries (a spreadsheet export is fine), your services and rough pricing, and access to your calendar. We handle the rest.</p></details>
-      <details><summary>How quickly will I see appointments?</summary><p>Most campaigns go live within two weeks, and first replies usually come in within hours of the first texts going out.</p></details>
+      <details><summary>How quickly will I see appointments?</summary><p>Most clients are onboarded and live within 7 days, and first replies usually come in within hours of the first texts going out.</p></details>
+      <details><summary>Do you work with surveyors and firms that buy their leads?</summary><p>Yes. Many surveying and removals firms buy leads from quote sites. We check how each lead was collected and what the person agreed to before anything is sent, so only leads you can lawfully contact get a message.</p></details>
       <details><summary>Do you work outside the UK?</summary><p>We're UK-based and UK-focused, and we're happy to talk to businesses in Ireland too.</p></details>
     </div>
   </div>
@@ -730,7 +768,7 @@ footer{padding:60px 0 40px;color:var(--muted);font-size:.9rem}
     <div class="foot">
       <div><a href="index.html" class="logo" style="font-size:1.5rem">wakely<span class="sun"></span></a><p style="margin-top:8px">Wake up your old leads.</p><div class="made"><span class="flag-uk"></span>Proudly built in the UK</div></div>
       <div><h5>Company</h5><a href="#how">How it works</a><a href="results.html">Client results</a><a href="#pricing">Pricing</a></div>
-      <div><h5>Industries</h5><a href="industries.html#home">Home improvement</a><a href="industries.html#solar">Solar &amp; energy</a><a href="industries.html#dental">Dental</a><a href="industries.html#aesthetics">Aesthetics</a></div>
+      <div><h5>Industries</h5><a href="surveyors.html">Home surveyors</a><a href="industries.html#removals">Removals</a><a href="industries.html#home">Home improvement</a><a href="industries.html#solar">Solar &amp; energy</a><a href="industries.html#dental">Dental</a><a href="industries.html#aesthetics">Aesthetics</a></div>
       <div><h5>Contact</h5><a href="#audit">Free list audit</a><a href="mailto:hello@wakely.co.uk">hello@wakely.co.uk</a></div>
     </div>
     <div class="legal"><span>© <span class="yr"></span> Wakely Ltd · Registered in England &amp; Wales</span><span>Privacy · Terms</span></div>
@@ -819,12 +857,12 @@ bandIO.observe($('band'));
 
 // conversation
 const wait=ms=>new Promise(r=>setTimeout(r,ms));
-const convo={booked:'Sat 10:00',messages:[
-  {from:'out',text:"Hi Sarah, it's Jess from Brightline Kitchens. You asked about a new kitchen last spring. Is that still on the cards?"},
-  {from:'in',text:"Oh hi! Yes, we put it on hold but we're thinking about it again"},
-  {from:'out',text:'Great to hear! Would a free updated quote help? We have a designer near you Thursday or Saturday.'},
-  {from:'in',text:'Saturday morning works'},
-  {from:'out',text:"Perfect, you're booked for Saturday at 10am. See you then 🙂"}]};
+const convo={booked:'Level 2 survey · Thu 10:00',messages:[
+  {from:'out',text:"Hi Sarah, it's Jess from Northfield Surveyors. You asked us for a survey quote back in March. Are you still buying? Reply STOP to opt out"},
+  {from:'in',text:"We are! The first house fell through but we've just had an offer accepted on another"},
+  {from:'out',text:'Congratulations! Shall I book a Level 2 survey for the new one? We have a surveyor free on Thursday.'},
+  {from:'in',text:"Yes please, Thursday's perfect"},
+  {from:'out',text:"Done, you're booked for Thursday at 10am. Details on their way 🙂"}]};
 const screen=$('homeScreen');
 async function play(){
   const token=Symbol();screen._t=token;const body=screen.querySelector('.convo-body');body.innerHTML='';
@@ -843,7 +881,7 @@ const sIO=new IntersectionObserver(es=>{if(es[0].isIntersecting){play();sIO.disc
 sIO.observe(screen);$('replayBtn').onclick=play;
 
 // video
-(()=>{const v=$('vsl'),b=$('soundBtn');v.muted=true;const p=v.play();if(p&&p.catch)p.catch(()=>{});
+(()=>{const v=$('vsl'),b=$('soundBtn');if(!v||!b)return;v.muted=true;const p=v.play();if(p&&p.catch)p.catch(()=>{});
   b.onclick=()=>{v.muted=!v.muted;if(!v.muted){v.currentTime=0;v.play()}b.innerHTML=v.muted?'<span>🔈</span> Sound on':'<span>🔇</span> Mute';b.setAttribute('aria-label',v.muted?'Turn sound on':'Mute')}})();
 
 // calculator

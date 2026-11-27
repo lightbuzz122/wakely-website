@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://wakely-website-six.vercel.app/sitemap.xml

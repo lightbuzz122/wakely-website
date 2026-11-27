@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Industries | Wakely</title>
-<meta name="description" content="How Wakely revives old leads in home improvement, solar, dental, aesthetics, automotive and property.">
+<meta name="description" content="How Wakely revives old leads for home surveyors, removals firms, home improvement, solar, dental, aesthetics, automotive and property businesses.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <script>document.documentElement.classList.add('js')</script>
@@ -445,6 +445,7 @@ form.audit .btn{border-radius:16px}
     <div class="nav-links">
       <a href="index.html">Home</a>
       <a href="index.html#how">How it works</a>
+      <a href="surveyors.html">Surveyors</a>
       <a href="industries.html" class="active">Industries</a>
       <a href="results.html">Client results</a>
       <a href="index.html#pricing">Pricing</a>
@@ -467,6 +468,8 @@ form.audit .btn{border-radius:16px}
 <section id="explorer" style="padding-top:20px">
   <div class="wrap">
     <div class="tabs">
+      <button class="tab" data-key="survey">🔍 Home surveying</button>
+      <button class="tab" data-key="removals">🚚 Removals</button>
       <button class="tab" data-key="home">🏠 Home improvement</button>
       <button class="tab" data-key="solar">☀️ Solar &amp; energy</button>
       <button class="tab" data-key="dental">🦷 Dental</button>
@@ -505,7 +508,9 @@ form.audit .btn{border-radius:16px}
 <section class="glow-zone">
   <div class="wrap">
     <div class="center reveal"><span class="eyebrow">All industries</span><h2>Find your fit</h2></div>
-    <div class="grid-3">
+    <div class="grid-4">
+      <a href="surveyors.html" class="card reveal"><div class="ico">🔍</div><span class="tag">Home surveying</span><h3>Level 2, Level 3 &amp; valuations</h3><p>Turn quote requests and fall-throughs into booked surveys.</p><span class="more">See the surveyor page →</span></a>
+      <a href="#" data-goto="removals" class="card reveal"><div class="ico">🚚</div><span class="tag">Removals</span><h3>Home removals &amp; storage</h3><p>Re-engage movers whose quotes went quiet while their sale stalled.</p><span class="more">See the conversation →</span></a>
       <a href="#" data-goto="home" class="card reveal"><div class="ico">🏠</div><span class="tag">Home improvement</span><h3>Kitchens, windows, extensions, bathrooms</h3><p>Turn unsold quotes into booked design visits.</p><span class="more">See the conversation →</span></a>
       <a href="#" data-goto="solar" class="card reveal"><div class="ico">☀️</div><span class="tag">Energy</span><h3>Solar, batteries &amp; heat pumps</h3><p>Use price and grant changes to restart the conversation.</p><span class="more">See the conversation →</span></a>
       <a href="#" data-goto="dental" class="card reveal"><div class="ico">🦷</div><span class="tag">Dental</span><h3>Implants, Invisalign, cosmetic</h3><p>Bring back consultations that stalled on cost.</p><span class="more">See the conversation →</span></a>
@@ -538,7 +543,7 @@ form.audit .btn{border-radius:16px}
     <div class="foot">
       <div><a href="index.html" class="logo" style="font-size:1.45rem">wakely<span class="sun"></span></a><p style="margin-top:8px">Wake up your old leads.</p><div class="made"><span class="flag-uk"></span>Proudly built in the UK</div></div>
       <div><h5>Company</h5><a href="index.html#how">How it works</a><a href="results.html">Client results</a><a href="index.html#pricing">Pricing</a></div>
-      <div><h5>Industries</h5><a href="industries.html#home">Home improvement</a><a href="industries.html#solar">Solar &amp; energy</a><a href="industries.html#dental">Dental</a><a href="industries.html#aesthetics">Aesthetics</a></div>
+      <div><h5>Industries</h5><a href="surveyors.html">Home surveyors</a><a href="industries.html#removals">Removals</a><a href="industries.html#home">Home improvement</a><a href="industries.html#solar">Solar &amp; energy</a><a href="industries.html#dental">Dental</a><a href="industries.html#aesthetics">Aesthetics</a></div>
       <div><h5>Contact</h5><a href="#audit">Free list audit</a><a href="mailto:hello@wakely.co.uk">hello@wakely.co.uk</a></div>
     </div>
     <div class="legal"><span>© <span class="yr"></span> Wakely Ltd · Registered in England &amp; Wales</span><span>Privacy · Terms</span></div>
@@ -547,6 +552,14 @@ form.audit .btn{border-radius:16px}
 
 <script>
 window.INDUSTRIES = {
+  survey: { tag: 'Home surveying', title: 'Sales fall through. Buyers come back.',
+    intro: 'Buyers request survey quotes, then the sale collapses or they pick someone else. Months later they are buying again and need a survey. We reach them first, in your name.',
+    value: '£400–£1,500', age: 'Quote requests from the last 18 months', hook: 'New purchase',
+    points: ['Revive Level 2, Level 2 with valuation and Level 3 quote requests', 'Re-engage bought leads and website enquiries that never booked', 'Book surveys straight into your surveyors\' diaries'] },
+  removals: { tag: 'Removals & storage', title: 'Every stalled sale is a move that still has to happen',
+    intro: 'Removals quotes go cold while sales drag through conveyancing. When completion gets close, a quick text puts you back at the top of their list.',
+    value: '£800–£3,000', age: 'Quotes from the last 12 months', hook: 'Completion date',
+    points: ['Re-engage quotes that went quiet during the sale', 'Ask about completion dates and confirm availability', 'Book home surveys and video quotes'] },
   home: { tag: 'Home improvement', title: 'Unsold quotes are money already on the table',
     intro: 'Kitchens, windows, extensions and bathrooms are big decisions. Customers get a quote, then life gets in the way. A friendly follow-up at the right time brings them back.',
     value: '£5k–£40k', age: 'Quotes from 3–24 months ago', hook: 'Updated quote',
@@ -618,6 +631,18 @@ async function playConvo(screen, convo) {
 }
 
 const CONVOS = {
+  survey: { business: 'Northfield Surveyors', booked: 'Level 2 · Thu 10:00', messages: [
+    { from: 'out', text: "Hi Sarah, it's Jess from Northfield Surveyors. You asked us for a survey quote back in March. Are you still buying? Reply STOP to opt out" },
+    { from: 'in', text: "We are! The first house fell through but we've just had an offer accepted on another" },
+    { from: 'out', text: 'Congratulations! Shall I book a Level 2 survey for the new one? We have a surveyor free on Thursday.' },
+    { from: 'in', text: "Yes please, Thursday's perfect" },
+    { from: 'out', text: "Done, you're booked for Thursday at 10am. Details on their way 🙂" } ] },
+  removals: { business: 'Swift Lane Removals', booked: 'Video quote · Mon 17:00', messages: [
+    { from: 'out', text: "Hi Ben, it's Kate at Swift Lane Removals. We quoted for your move back in the summer. Do you have a completion date yet? Reply STOP to opt out" },
+    { from: 'in', text: 'Finally! Looks like mid-January' },
+    { from: 'out', text: 'Brilliant. January books up fast. Want a quick video call to confirm the quote and hold a date?' },
+    { from: 'in', text: 'Monday after work?' },
+    { from: 'out', text: "Booked for Monday at 5pm. Speak then!" } ] },
   home: { business: 'Brightline Kitchens', booked: 'Sat 10:00', messages: [
     { from: 'out', text: "Hi Sarah, it's Jess from Brightline Kitchens. You asked about a new kitchen last spring. Is that still on the cards?" },
     { from: 'in', text: "Oh hi! Yes, we put it on hold but we're thinking about it again" },
@@ -697,7 +722,7 @@ if (IND) {
     document.getElementById('explorer').scrollIntoView({ behavior: 'smooth', block: 'start' });
   });
   const initial = location.hash.slice(1);
-  show(IND[initial] ? initial : 'home');
+  show(IND[initial] ? initial : 'survey');
   document.querySelectorAll('[data-goto]').forEach(a => a.onclick = e => {
     e.preventDefault(); show(a.dataset.goto);
     document.getElementById('explorer').scrollIntoView({ behavior: 'smooth' });
