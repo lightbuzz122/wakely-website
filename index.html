@@ -207,6 +207,25 @@ nav.scrolled{border-color:var(--line);box-shadow:0 8px 24px -18px rgba(14,27,51,
 .spot-stats b{display:block;font-family:"Fraunces",serif;font-weight:500;font-size:1.7rem;color:var(--navy);line-height:1.1}
 .spot-stats span{font-size:.9rem;color:var(--muted)}
 @media(max-width:860px){.spot{grid-template-columns:1fr;padding:30px 22px;gap:26px}}
+/* why wakely */
+.why{display:grid;grid-template-columns:1fr 1.15fr;gap:56px;align-items:start}
+.why-points{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.why-points .card{padding:26px 24px}
+.why-points h3{font-size:1.08rem}
+.week{margin-top:56px;background:#fff;border-radius:24px;padding:30px 32px;box-shadow:var(--sh-2),inset 0 0 0 1px var(--line-2)}
+.week-head{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap;margin-bottom:22px}
+.week-head h3{font-size:1.35rem}
+.week-head small{color:var(--muted)}
+.days{display:grid;grid-template-columns:repeat(4,1fr);gap:0;position:relative}
+.days::before{content:"";position:absolute;left:12px;right:12px;top:11px;height:2px;background:linear-gradient(90deg,#F7B23B,#F26B4F);opacity:.35}
+.day{position:relative;padding:0 16px 0 0}
+.day i{display:block;width:24px;height:24px;border-radius:50%;background:#fff;box-shadow:inset 0 0 0 2px #F26B4F,0 0 0 5px #fff;margin-bottom:16px;position:relative}
+.day i::after{content:"";position:absolute;inset:7px;border-radius:50%;background:var(--sun)}
+.day b{display:block;font-size:.74rem;letter-spacing:.12em;text-transform:uppercase;color:var(--coral);margin-bottom:4px}
+.day h4{font-family:"Fraunces",serif;font-weight:500;font-size:1.08rem;color:var(--navy);margin-bottom:4px}
+.day p{font-size:.9rem;color:var(--muted)}
+@media(max-width:960px){.why{grid-template-columns:1fr;gap:34px}}
+@media(max-width:760px){.why-points{grid-template-columns:1fr}.days{grid-template-columns:1fr;gap:20px}.days::before{display:none}.week{padding:24px 20px}}
 /* steps */
 .steps{position:relative}
 .steps::before{content:"";position:absolute;top:58px;left:12%;right:12%;height:2px;background:repeating-linear-gradient(90deg,#EBC9A0 0 8px,transparent 8px 16px);z-index:0}
@@ -649,6 +668,35 @@ footer{padding:60px 0 40px;color:var(--muted);font-size:.9rem}
   </div>
 </section>
 
+<!-- ================= WHY WAKELY ================= -->
+<section id="why">
+  <div class="wrap">
+    <div class="why">
+      <div class="reveal">
+        <span class="kicker">Why Wakely</span>
+        <h2 style="margin:16px 0 20px">Built by people who've worked the sales seat.</h2>
+        <p class="lead">Before Wakely, we worked in sales and set up follow-up and outbound operations for service businesses, from surveying firms to trades. Wakely is that same operation, packaged and run for you. You're not buying software and hoping. You're getting a process that's already been put to work.</p>
+        <a href="#audit" class="btn btn-sun" style="margin-top:28px">Talk to us about your list <span class="arr">→</span></a>
+      </div>
+      <div class="why-points">
+        <div class="card tilt reveal"><div class="icon"><svg><use href="#i-chat"/></svg></div><h3>Sales experience, not just software</h3><p>We've done the follow-up ourselves, so every message is written by people who know how customers really reply.</p></div>
+        <div class="card tilt reveal d1"><div class="icon"><svg><use href="#i-list"/></svg></div><h3>A process that's been run before</h3><p>The same steps we've used setting up outbound for firms: check the list, write the sequence, handle replies, fill the diary.</p></div>
+        <div class="card tilt reveal d2"><div class="icon"><svg><use href="#i-survey"/></svg></div><h3>A deep focus on surveying</h3><p>Surveying firms are our main focus right now. We know Level 2 from Level 3, and why buyers go quiet between quote and booking.</p></div>
+        <div class="card tilt reveal d3"><div class="icon"><svg><use href="#i-badge"/></svg></div><h3>Works across industries</h3><p>The playbook adapts to removals, home improvement, energy, clinics, property and more, with wording tailored to each.</p></div>
+      </div>
+    </div>
+    <div class="week reveal">
+      <div class="week-head"><h3>Your first 7 days with Wakely</h3><small>From first call to first texts out</small></div>
+      <div class="days">
+        <div class="day"><i></i><b>Day 1</b><h4>Kick-off call</h4><p>We learn your services, prices, area and diary. Paperwork signed.</p></div>
+        <div class="day"><i></i><b>Days 2–3</b><h4>List check</h4><p>We clean your old enquiries and check where every lead came from.</p></div>
+        <div class="day"><i></i><b>Days 4–5</b><h4>Campaign written</h4><p>Texts and replies written in your firm's voice, approved by you.</p></div>
+        <div class="day"><i></i><b>Days 6–7</b><h4>Live</h4><p>First messages go out, checked by a person. Bookings land in your diary.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- ================= RESULTS TEASER ================= -->
 <section style="padding-top:0">
   <div class="wrap">
@@ -767,7 +815,7 @@ footer{padding:60px 0 40px;color:var(--muted);font-size:.9rem}
   <div class="wrap">
     <div class="foot">
       <div><a href="index.html" class="logo" style="font-size:1.5rem">wakely<span class="sun"></span></a><p style="margin-top:8px">Wake up your old leads.</p><div class="made"><span class="flag-uk"></span>Proudly built in the UK</div></div>
-      <div><h5>Company</h5><a href="#how">How it works</a><a href="results.html">Client results</a><a href="#pricing">Pricing</a></div>
+      <div><h5>Company</h5><a href="index.html#why">About us</a><a href="#how">How it works</a><a href="results.html">Client results</a><a href="#pricing">Pricing</a></div>
       <div><h5>Industries</h5><a href="surveyors.html">Home surveyors</a><a href="industries.html#removals">Removals</a><a href="industries.html#home">Home improvement</a><a href="industries.html#solar">Solar &amp; energy</a><a href="industries.html#dental">Dental</a><a href="industries.html#aesthetics">Aesthetics</a></div>
       <div><h5>Contact</h5><a href="#audit">Free list audit</a><a href="mailto:hello@wakely.co.uk">hello@wakely.co.uk</a></div>
     </div>
