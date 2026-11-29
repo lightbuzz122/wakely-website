@@ -436,6 +436,56 @@ footer{padding:60px 0 40px;color:var(--muted);font-size:.9rem}
 }
 @media(hover:none){.card::before{display:none}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.js .reveal,.float-in{opacity:1!important;transform:none!important;translate:none!important}}
+
+/* ---- corporate tightening ---- */
+section{padding:84px 0}
+.center{margin-bottom:44px}
+h2{font-size:clamp(1.8rem,3.1vw,2.55rem)}
+.vsl{padding-bottom:64px}
+.white{background:#fff;border-top:1px solid var(--line-2);border-bottom:1px solid var(--line-2)}
+.white .card{box-shadow:var(--sh-1),inset 0 0 0 1px var(--line)}
+.head-row{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;margin-bottom:40px;flex-wrap:wrap}
+.head-row h2{margin-top:12px}
+.head-row .lead{margin-top:14px;font-size:1.04rem}
+/* sector bar */
+.sector{background:#fff;border-top:1px solid var(--line-2);border-bottom:1px solid var(--line-2);position:relative;z-index:3}
+.sector-in{display:flex;align-items:center;gap:28px;padding-block:20px;flex-wrap:wrap}
+.sector-label{font-size:.74rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--coral);white-space:nowrap}
+.sector-items{display:flex;flex-wrap:wrap;gap:6px 26px;align-items:center}
+.sector-items span{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:.92rem;color:var(--navy)}
+.sector-items span.dim{color:var(--soft)}
+.sector-items svg{width:18px;height:18px;color:var(--coral)}
+.sector-items span.dim svg{color:var(--soft)}
+/* surveyor spotlight */
+.sv-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
+.sv-top .tag{margin:0}
+.sv-n{font-family:"Fraunces",serif;color:var(--line);font-size:2rem;line-height:1;transition:color .3s}
+.card:hover .sv-n{color:#F3C79A}
+.mini{margin-top:18px;padding-top:16px;border-top:1px dashed var(--line)}
+.mini i{display:inline-block;font-style:normal;font-size:.84rem;line-height:1.4;background:var(--cream);color:var(--ink);padding:9px 12px;border-radius:14px;border-bottom-left-radius:4px;box-shadow:inset 0 0 0 1px var(--line);transition:transform .3s}
+.card:hover .mini i{transform:translateY(-2px)}
+.sp-facts{margin-top:26px;display:grid;grid-template-columns:repeat(4,1fr);border-radius:18px;background:var(--navy);color:#fff;overflow:hidden;box-shadow:0 24px 50px -30px rgba(14,27,51,.7)}
+.sp-facts div{padding:20px 22px;border-right:1px solid rgba(255,255,255,.08)}
+.sp-facts div:last-child{border-right:0}
+.sp-facts b{display:block;font-size:.98rem}
+.sp-facts span{font-size:.84rem;color:rgba(255,255,255,.62)}
+/* industries compact */
+.ind-grid .card{padding:24px 22px}
+.ind-grid .card .icon{width:42px;height:42px;margin-bottom:16px}
+.ind-grid .card .icon svg{width:20px;height:20px}
+/* compliance + faq */
+.cf{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px;align-items:start}
+.rules{display:grid;gap:18px}
+.rules div{display:flex;gap:14px;align-items:flex-start}
+.rules p{color:var(--muted);font-size:.96rem}
+.rules b{color:var(--navy)}
+.ri{flex:none;width:40px;height:40px;border-radius:12px;display:grid;place-items:center;color:var(--coral);background:linear-gradient(180deg,#FFF8EE,#FCEBD6);box-shadow:inset 0 0 0 1px #F6DDBA}
+.ri svg{width:20px;height:20px}
+.cf .faq{margin:0;max-width:none;box-shadow:none;padding:0;background:transparent;border-radius:0}
+.cf details{padding:18px 0}
+.final{padding:60px 0 70px}
+@media(max-width:960px){.cf{grid-template-columns:1fr;gap:44px}.sp-facts{grid-template-columns:1fr 1fr}.sp-facts div:nth-child(2){border-right:0}.sp-facts div:nth-child(-n+2){border-bottom:1px solid rgba(255,255,255,.08)}}
+@media(max-width:760px){section{padding:60px 0}.sector-in{gap:12px}.sector-items{gap:6px 16px}.sector-items span{font-size:.84rem}.head-row{margin-bottom:28px}.head-row .btn{width:100%}.sp-facts{grid-template-columns:1fr}.sp-facts div{border-right:0;border-bottom:1px solid rgba(255,255,255,.08)}}
 </style>
 </head>
 <body>
@@ -468,7 +518,6 @@ footer{padding:60px 0 40px;color:var(--muted);font-size:.9rem}
     <div class="nav-links">
       <a href="index.html" class="active">Home</a>
       <a href="#how">How it works</a>
-      <a href="surveyors.html">Surveyors</a>
       <a href="industries.html">Industries</a>
       <a href="results.html">Client results</a>
       <a href="#pricing">Pricing</a>
@@ -507,9 +556,9 @@ footer{padding:60px 0 40px;color:var(--muted);font-size:.9rem}
     </div>
 
     <div class="hero-copy">
-      <div class="badge-uk"><span class="flag-uk"></span>Built in the UK for surveyors &amp; service businesses</div>
+      <div class="badge-uk"><span class="flag-uk"></span>Lead revival for UK home surveyors &amp; service businesses</div>
       <h1>Your old leads aren't dead.<br>They're <em class="sunny">asleep.</em></h1>
-      <p class="lead">Wakely texts your old enquiries and unsold quotes, finds out who's still interested, and books them straight back into your diary. You only pay for the appointments.</p>
+      <p class="lead">Wakely texts your old enquiries, from Level 2 and Level 3 survey requests to removals and home improvement quotes, finds out who's still interested, and books them straight into your diary. You only pay for the appointments.</p>
       <div class="hero-ctas">
         <a href="#audit" class="btn btn-sun">See what your list is worth <span class="arr">→</span></a>
         <a href="#how" class="btn btn-ghost">How it works</a>
@@ -535,6 +584,45 @@ footer{padding:60px 0 40px;color:var(--muted);font-size:.9rem}
     </div>
   </div>
 </header>
+
+<!-- ================= SECTOR BAR ================= -->
+<div class="sector">
+  <div class="wrap sector-in">
+    <span class="sector-label">Specialists in residential surveying</span>
+    <div class="sector-items">
+      <span><svg><use href="#i-survey"/></svg>Level 2 surveys</span>
+      <span><svg><use href="#i-key"/></svg>Level 2 with valuation</span>
+      <span><svg><use href="#i-house"/></svg>Level 3 building surveys</span>
+      <span class="dim"><svg><use href="#i-truck"/></svg>Removals</span>
+      <span class="dim"><svg><use href="#i-sun"/></svg>Home &amp; energy</span>
+    </div>
+  </div>
+</div>
+
+<!-- ================= SURVEYOR SPOTLIGHT ================= -->
+<section class="white sp" id="surveyors">
+  <div class="wrap">
+    <div class="head-row reveal">
+      <div>
+        <span class="kicker">Our main focus · Home surveyors</span>
+        <h2>Lead revival built for surveying firms</h2>
+        <p class="lead">When a sale falls through, the buyer is usually back in the market within months, needing a survey all over again. We contact your old quote requests at the right moment and book them into your surveyors' diaries.</p>
+      </div>
+      <a href="surveyors.html" class="btn btn-navy">Surveyor campaigns <span class="arr">→</span></a>
+    </div>
+    <div class="grid-3 sp-grid">
+      <div class="card tilt reveal sv"><div class="sv-top"><span class="tag">Level 2</span><span class="sv-n">01</span></div><h3>Level 2 surveys</h3><p>Formerly the HomeBuyer Report. The most requested survey and the quickest to revive.</p><div class="mini"><i>Hi Mark, are you still buying in Leeds? We can survey this week.</i></div></div>
+      <div class="card tilt reveal d1 sv"><div class="sv-top"><span class="tag">Level 2 + valuation</span><span class="sv-n">02</span></div><h3>With valuation</h3><p>Buyers who want reassurance on price, often after a down valuation elsewhere.</p><div class="mini"><i>Hi Priya, would a survey with valuation help before you commit?</i></div></div>
+      <div class="card tilt reveal d2 sv"><div class="sv-top"><span class="tag">Level 3</span><span class="sv-n">03</span></div><h3>Building surveys</h3><p>Older, larger or altered homes. Higher fees, and buyers who need guidance on which level fits.</p><div class="mini"><i>Hi Tom, for a 1930s semi a Level 3 is worth it. Want a slot?</i></div></div>
+    </div>
+    <div class="sp-facts reveal">
+      <div><b>Pay per booked survey</b><span>Not per text, not per lead</span></div>
+      <div><b>Live within 7 days</b><span>Signed to first texts out</span></div>
+      <div><b>Bought &amp; website leads</b><span>Quote-site leads checked first</span></div>
+      <div><b>Your firm's name</b><span>Every message checked by a person</span></div>
+    </div>
+  </div>
+</section>
 
 <!-- ================= PIPELINE BAND ================= -->
 <div class="band" id="band">
@@ -585,33 +673,13 @@ footer{padding:60px 0 40px;color:var(--muted);font-size:.9rem}
   </div>
 </section>
 
-<!-- ================= SURVEYOR SPOTLIGHT ================= -->
-<section style="padding-top:10px">
-  <div class="wrap">
-    <div class="card spot reveal">
-      <div>
-        <span class="kicker">Spotlight · Home surveyors</span>
-        <h2 style="margin:14px 0 16px">Survey quotes go quiet. Buyers don't stop moving.</h2>
-        <p class="lead" style="font-size:1.05rem">When a sale falls through, the buyer usually finds another house within months, and needs a survey all over again. We text your old quote requests at the right moment and book them straight into your surveyors' diaries.</p>
-        <div class="spot-tags"><span>Level 2 surveys</span><span>Level 2 with valuation</span><span>Level 3 building surveys</span><span>Bought &amp; website leads</span></div>
-        <a href="surveyors.html" class="btn btn-navy" style="margin-top:26px">See how it works for surveyors <span class="arr">→</span></a>
-      </div>
-      <div class="spot-stats">
-        <div><b>Pay per</b><span>booked survey, not per text</span></div>
-        <div><b>7 days</b><span>from signed to first texts out</span></div>
-        <div><b>0</b><span>extra lead spend needed</span></div>
-      </div>
-    </div>
-  </div>
-</section>
-
 <!-- ================= HOW ================= -->
-<section id="how" style="padding-top:20px">
+<section id="how">
   <div class="wrap">
     <div class="center reveal">
       <span class="kicker">How it works</span>
       <h2>From forgotten list to full diary in four steps</h2>
-      <p class="lead">We do the work. You show up to the appointments.</p>
+      <p class="lead">We do the work. You turn up to the appointments.</p>
     </div>
     <div class="grid-4 steps">
       <div class="card tilt reveal"><div class="icon"><svg><use href="#i-list"/></svg></div><div class="step-n">01</div><h3>Send us your list</h3><p>Old enquiries, unsold quotes, no-shows. We clean it, remove opt-outs and check consent.</p></div>
@@ -648,26 +716,6 @@ footer{padding:60px 0 40px;color:var(--muted);font-size:.9rem}
   </div>
 </section>
 
-<!-- ================= INDUSTRIES ================= -->
-<section>
-  <div class="wrap">
-    <div class="center reveal">
-      <span class="kicker">Who it's for</span>
-      <h2>Built for businesses where one booking is worth hundreds or thousands</h2>
-    </div>
-    <div class="grid-4">
-      <a href="surveyors.html" class="card tilt reveal"><div class="icon"><svg><use href="#i-survey"/></svg></div><span class="tag">Home surveying</span><h3>Level 2, Level 3 &amp; valuations</h3><p>Turn quote requests and fall-throughs into booked surveys.</p><span class="more">Explore <span>→</span></span></a>
-      <a href="industries.html#removals" class="card tilt reveal d1"><div class="icon"><svg><use href="#i-truck"/></svg></div><span class="tag">Removals</span><h3>Home removals &amp; storage</h3><p>Quotes go cold while sales stall. Be there when they move.</p><span class="more">Explore <span>→</span></span></a>
-      <a href="industries.html#home" class="card tilt reveal"><div class="icon"><svg><use href="#i-house"/></svg></div><span class="tag">Home improvement</span><h3>Kitchens, windows, extensions</h3><p>Unsold quotes are your biggest untapped asset.</p><span class="more">Explore <span>→</span></span></a>
-      <a href="industries.html#solar" class="card tilt reveal d1"><div class="icon"><svg><use href="#i-sun"/></svg></div><span class="tag">Energy</span><h3>Solar, batteries &amp; heat pumps</h3><p>New prices and grants give old leads a fresh reason to talk.</p><span class="more">Explore <span>→</span></span></a>
-      <a href="industries.html#dental" class="card tilt reveal d2"><div class="icon"><svg><use href="#i-tooth"/></svg></div><span class="tag">Dental</span><h3>Implants, Invisalign, cosmetic</h3><p>Turn "I'll think about it" into booked treatment.</p><span class="more">Explore <span>→</span></span></a>
-      <a href="industries.html#aesthetics" class="card tilt reveal"><div class="icon"><svg><use href="#i-spark"/></svg></div><span class="tag">Aesthetics</span><h3>Clinics &amp; cosmetic surgery</h3><p>Re-engage past enquiries and lapsed clients.</p><span class="more">Explore <span>→</span></span></a>
-      <a href="industries.html#auto" class="card tilt reveal d1"><div class="icon"><svg><use href="#i-car"/></svg></div><span class="tag">Automotive</span><h3>Car sales &amp; finance</h3><p>Bring test-drive enquiries back to the forecourt.</p><span class="more">Explore <span>→</span></span></a>
-      <a href="industries.html#property" class="card tilt reveal d2"><div class="icon"><svg><use href="#i-key"/></svg></div><span class="tag">Property</span><h3>Estate &amp; letting agents</h3><p>Valuations that never listed, landlords who never signed.</p><span class="more">Explore <span>→</span></span></a>
-    </div>
-  </div>
-</section>
-
 <!-- ================= WHY WAKELY ================= -->
 <section id="why">
   <div class="wrap">
@@ -697,27 +745,35 @@ footer{padding:60px 0 40px;color:var(--muted);font-size:.9rem}
   </div>
 </section>
 
-<!-- ================= RESULTS TEASER ================= -->
-<section style="padding-top:0">
+<!-- ================= INDUSTRIES ================= -->
+<section class="white">
   <div class="wrap">
-    <div class="card proof reveal">
+    <div class="head-row reveal">
       <div>
-        <span class="kicker">Client results</span>
-        <h2 style="margin:14px 0 14px">Real businesses. Real bookings.</h2>
-        <p>See how businesses we've worked with turned their old lists into booked appointments, with the numbers to prove it.</p>
+        <span class="kicker">Beyond surveying</span>
+        <h2>One proven playbook, eight industries</h2>
       </div>
-      <div style="text-align:right"><a href="results.html" class="btn btn-navy">View client results <span class="arr">→</span></a></div>
+      <a href="industries.html" class="btn btn-ghost">See every industry <span class="arr">→</span></a>
+    </div>
+    <div class="grid-4 ind-grid">
+      <a href="surveyors.html" class="card tilt reveal"><div class="icon"><svg><use href="#i-survey"/></svg></div><span class="tag">Home surveying</span><h3>Level 2, Level 3 &amp; valuations</h3><p>Turn quote requests and fall-throughs into booked surveys.</p><span class="more">Explore <span>→</span></span></a>
+      <a href="industries.html#removals" class="card tilt reveal d1"><div class="icon"><svg><use href="#i-truck"/></svg></div><span class="tag">Removals</span><h3>Home removals &amp; storage</h3><p>Quotes go cold while sales stall. Be there when they move.</p><span class="more">Explore <span>→</span></span></a>
+      <a href="industries.html#home" class="card tilt reveal"><div class="icon"><svg><use href="#i-house"/></svg></div><span class="tag">Home improvement</span><h3>Kitchens, windows, extensions</h3><p>Unsold quotes are your biggest untapped asset.</p><span class="more">Explore <span>→</span></span></a>
+      <a href="industries.html#solar" class="card tilt reveal d1"><div class="icon"><svg><use href="#i-sun"/></svg></div><span class="tag">Energy</span><h3>Solar, batteries &amp; heat pumps</h3><p>New prices and grants give old leads a fresh reason to talk.</p><span class="more">Explore <span>→</span></span></a>
+      <a href="industries.html#dental" class="card tilt reveal d2"><div class="icon"><svg><use href="#i-tooth"/></svg></div><span class="tag">Dental</span><h3>Implants, Invisalign, cosmetic</h3><p>Turn "I'll think about it" into booked treatment.</p><span class="more">Explore <span>→</span></span></a>
+      <a href="industries.html#aesthetics" class="card tilt reveal"><div class="icon"><svg><use href="#i-spark"/></svg></div><span class="tag">Aesthetics</span><h3>Clinics &amp; cosmetic surgery</h3><p>Re-engage past enquiries and lapsed clients.</p><span class="more">Explore <span>→</span></span></a>
+      <a href="industries.html#auto" class="card tilt reveal d1"><div class="icon"><svg><use href="#i-car"/></svg></div><span class="tag">Automotive</span><h3>Car sales &amp; finance</h3><p>Bring test-drive enquiries back to the forecourt.</p><span class="more">Explore <span>→</span></span></a>
+      <a href="industries.html#property" class="card tilt reveal d2"><div class="icon"><svg><use href="#i-key"/></svg></div><span class="tag">Property</span><h3>Estate &amp; letting agents</h3><p>Valuations that never listed, landlords who never signed.</p><span class="more">Explore <span>→</span></span></a>
     </div>
   </div>
 </section>
 
 <!-- ================= CALCULATOR ================= -->
-<section id="calculator" style="padding-top:20px">
+<section id="calculator">
   <div class="wrap">
-    <div class="center reveal">
-      <span class="kicker">What's your list worth?</span>
-      <h2>Do the maths on your sleeping leads</h2>
-      <p class="lead">Move the sliders to match your business.</p>
+    <div class="head-row reveal">
+      <div><span class="kicker">What's your list worth?</span><h2>Do the maths on your sleeping leads</h2></div>
+      <p class="lead" style="max-width:360px">Move the sliders to match your business. Surveyors: set job value to your average fee.</p>
     </div>
     <div class="calc reveal">
       <div class="calc-in">
@@ -738,7 +794,7 @@ footer{padding:60px 0 40px;color:var(--muted);font-size:.9rem}
 </section>
 
 <!-- ================= PRICING ================= -->
-<section id="pricing" style="padding-top:20px">
+<section id="pricing" class="white">
   <div class="wrap">
     <div class="center reveal"><span class="kicker">Pricing</span><h2>You only pay when it works</h2></div>
     <div class="grid-2 pricing">
@@ -761,24 +817,23 @@ footer{padding:60px 0 40px;color:var(--muted);font-size:.9rem}
   </div>
 </section>
 
-<!-- ================= COMPLIANCE ================= -->
-<section style="padding-top:20px">
-  <div class="wrap">
-    <div class="center reveal"><span class="kicker">Done properly</span><h2>Built around UK rules, not American ones</h2></div>
-    <div class="grid-4">
-      <div class="card tilt reveal"><div class="icon"><svg><use href="#i-search"/></svg></div><h3>Consent checked</h3><p>Every list is reviewed for where leads came from before a single text goes out.</p></div>
-      <div class="card tilt reveal d1"><div class="icon"><svg><use href="#i-stop"/></svg></div><h3>Opt-outs honoured</h3><p>Every message offers a free opt-out, respected across all campaigns.</p></div>
-      <div class="card tilt reveal d2"><div class="icon"><svg><use href="#i-lock"/></svg></div><h3>Your data stays yours</h3><p>We act as your data processor under a signed agreement. No list reselling, ever.</p></div>
-      <div class="card tilt reveal d3"><div class="icon"><svg><use href="#i-badge"/></svg></div><h3>Your brand, protected</h3><p>Customers hear from your business, so the trust stays with you.</p></div>
+<!-- ================= COMPLIANCE + FAQ ================= -->
+<section id="faq" class="white">
+  <div class="wrap cf">
+    <div class="reveal">
+      <span class="kicker">Done properly</span>
+      <h2 style="margin:14px 0 26px">Built around UK rules</h2>
+      <div class="rules">
+        <div><span class="ri"><svg><use href="#i-search"/></svg></span><p><b>Consent checked.</b> Every list, including quote-site leads, is reviewed before a single text goes out.</p></div>
+        <div><span class="ri"><svg><use href="#i-stop"/></svg></span><p><b>Opt-outs honoured.</b> Every first message offers a free opt-out, respected across all campaigns.</p></div>
+        <div><span class="ri"><svg><use href="#i-lock"/></svg></span><p><b>Your data stays yours.</b> We act as your data processor under a signed agreement. No list reselling, ever.</p></div>
+        <div><span class="ri"><svg><use href="#i-badge"/></svg></span><p><b>Your brand, protected.</b> Customers hear from your firm, so the trust stays with you.</p></div>
+      </div>
     </div>
-  </div>
-</section>
-
-<!-- ================= FAQ ================= -->
-<section id="faq" style="padding-top:20px">
-  <div class="wrap">
-    <div class="center reveal"><span class="kicker">FAQ</span><h2>Questions owners ask us</h2></div>
-    <div class="faq reveal">
+    <div class="reveal d2">
+      <span class="kicker">FAQ</span>
+      <h2 style="margin:14px 0 22px">Questions owners ask us</h2>
+<div class="faq">
       <details><summary>Will the texts sound like a robot?</summary><p>No. Every campaign is written for your industry in a warm, natural tone. Replies read like someone from your team.</p></details>
       <details><summary>How old can the leads be?</summary><p>The fresher the better, but leads from the last one to two years often respond well. We'll tell you honestly what's worth contacting during your free audit.</p></details>
       <details><summary>Is this compliant with UK rules?</summary><p>Yes, when done properly. We check how each lead was collected, include an opt-out in every message, and work under a data processing agreement with you.</p></details>
@@ -786,6 +841,7 @@ footer{padding:60px 0 40px;color:var(--muted);font-size:.9rem}
       <details><summary>How quickly will I see appointments?</summary><p>Most clients are onboarded and live within 7 days, and first replies usually come in within hours of the first texts going out.</p></details>
       <details><summary>Do you work with surveyors and firms that buy their leads?</summary><p>Yes. Many surveying and removals firms buy leads from quote sites. We check how each lead was collected and what the person agreed to before anything is sent, so only leads you can lawfully contact get a message.</p></details>
       <details><summary>Do you work outside the UK?</summary><p>We're UK-based and UK-focused, and we're happy to talk to businesses in Ireland too.</p></details>
+    </div>
     </div>
   </div>
 </section>
