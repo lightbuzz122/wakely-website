@@ -474,7 +474,7 @@ footer{padding:60px 0 40px;color:var(--muted);font-size:.9rem}
       <a href="#pricing">Pricing</a>
       <a href="#faq">FAQ</a>
     </div>
-    <a href="#audit" class="btn btn-sun nav-cta">Free list audit</a>
+    <a href="fit-check.html" class="btn btn-sun nav-cta">Free list audit</a>
     <button class="burger" aria-label="Menu"><span></span><span></span><span></span></button>
   </div>
 </nav>
@@ -794,7 +794,7 @@ footer{padding:60px 0 40px;color:var(--muted);font-size:.9rem}
       <div><a href="index.html" class="logo" style="font-size:1.5rem">wakely<span class="sun"></span></a><p style="margin-top:8px">Wake up your old leads.</p><div class="made"><span class="flag-uk"></span>Proudly built in the UK</div></div>
       <div><h5>Company</h5><a href="index.html#why">About us</a><a href="index.html#how">How it works</a><a href="results.html">Client results</a><a href="#pricing">Pricing</a></div>
       <div><h5>Industries</h5><a href="surveyors.html">Home surveyors</a><a href="industries.html#removals">Removals</a><a href="industries.html#home">Home improvement</a><a href="industries.html#solar">Solar &amp; energy</a><a href="industries.html#dental">Dental</a><a href="industries.html#aesthetics">Aesthetics</a></div>
-      <div><h5>Contact</h5><a href="#audit">Free list audit</a><a href="mailto:hello@wakely.co.uk">hello@wakely.co.uk</a></div>
+      <div><h5>Contact</h5><a href="fit-check.html">Fit check &amp; free review</a><a href="mailto:hello@wakely.co.uk">hello@wakely.co.uk</a></div>
     </div>
     <div class="legal"><span>© <span class="yr"></span> Wakely Ltd · Registered in England &amp; Wales</span><span>Privacy · Terms</span></div>
   </div>
@@ -928,6 +928,12 @@ sliders.forEach(id=>$(id).addEventListener('input',calc));calc();
 // form + year
 document.querySelector('form.audit').onsubmit=e=>{e.preventDefault();e.target.parentElement.innerHTML='<div class="form-done">Thanks! We\'ll be in touch within one working day.</div>'};
 document.querySelectorAll('.yr').forEach(y=>y.textContent=new Date().getFullYear());
+</script>
+<script>
+// mini audit forms hand over to the full fit check
+document.querySelectorAll('form.audit').forEach(f=>f.onsubmit=e=>{e.preventDefault();const i=f.querySelectorAll('input');
+  try{sessionStorage.setItem('wakelyPrefill',JSON.stringify({biz:i[0]&&i[0].value,email:i[1]&&i[1].value}))}catch(x){}
+  location.href='fit-check.html'});
 </script>
 </body>
 </html>
