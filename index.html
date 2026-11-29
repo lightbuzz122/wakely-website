@@ -486,6 +486,56 @@ h2{font-size:clamp(1.8rem,3.1vw,2.55rem)}
 .final{padding:60px 0 70px}
 @media(max-width:960px){.cf{grid-template-columns:1fr;gap:44px}.sp-facts{grid-template-columns:1fr 1fr}.sp-facts div:nth-child(2){border-right:0}.sp-facts div:nth-child(-n+2){border-bottom:1px solid rgba(255,255,255,.08)}}
 @media(max-width:760px){section{padding:60px 0}.sector-in{gap:12px}.sector-items{gap:6px 16px}.sector-items span{font-size:.84rem}.head-row{margin-bottom:28px}.head-row .btn{width:100%}.sp-facts{grid-template-columns:1fr}.sp-facts div{border-right:0;border-bottom:1px solid rgba(255,255,255,.08)}}
+
+/* merged surveyor panel */
+.sp-panel{background:#fff;border-radius:24px;overflow:hidden;box-shadow:var(--sh-2),inset 0 0 0 1px var(--line)}
+.sp-panel .sp-grid{gap:0}
+.sp-panel .card.sv{border-radius:0;box-shadow:none!important;background:transparent;transform:none!important;padding:30px 30px 28px}
+.sp-panel .card.sv+.card.sv{border-left:1px solid var(--line-2)}
+.sp-panel .card.sv::after{display:none}
+.sp-panel .card.sv:hover{background:linear-gradient(180deg,#fff,#FFF8EE)}
+.sp-panel .sp-facts{margin:0;border-radius:0;box-shadow:none}
+@media(max-width:960px){.sp-panel .card.sv+.card.sv{border-left:0;border-top:1px solid var(--line-2)}}
+
+/* instant quotes */
+.iq{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;background:linear-gradient(135deg,#fff,#FFF8EE);border-radius:28px;padding:48px;box-shadow:var(--sh-2),inset 0 0 0 1px var(--line)}
+.iq-list{list-style:none;display:grid;gap:10px;margin-top:22px}
+.iq-list li{display:flex;gap:10px;font-size:.95rem;color:var(--ink)}
+.iq-list li::before{content:"";flex:none;width:18px;height:18px;margin-top:3px;border-radius:50%;background:#FFEBDD url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23F26B4F' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5L20 7'/%3E%3C/svg%3E") center/11px no-repeat}
+.mail{background:#fff;border-radius:18px;overflow:hidden;box-shadow:var(--sh-3),inset 0 0 0 1px var(--line);transform:rotate(1.2deg);transition:transform .5s cubic-bezier(.2,.7,.3,1)}
+.iq:hover .mail{transform:rotate(0) translateY(-4px)}
+.mail-bar{display:flex;align-items:center;gap:6px;padding:10px 14px;background:var(--cream);border-bottom:1px solid var(--line-2);font-size:.74rem;color:var(--muted)}
+.mail-bar i{width:9px;height:9px;border-radius:50%;background:#E3DACB}
+.mail-bar span{margin-left:8px;font-weight:700}.mail-bar em{margin-left:auto;font-style:normal}
+.mail-head{padding:16px 20px;border-bottom:1px solid var(--line-2)}
+.mail-from{display:flex;gap:10px;align-items:center}
+.mf-av{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--navy);color:#fff;font-size:.72rem;font-weight:700}
+.mail-from b{display:block;font-size:.88rem;color:var(--navy)}.mail-from small{font-size:.74rem;color:var(--muted)}
+.mail-sub{margin-top:10px;font-weight:700;color:var(--navy);font-size:.95rem}
+.mail-body{padding:16px 20px 20px;font-size:.86rem;color:var(--ink)}
+.q-table{margin:12px 0;border-radius:12px;overflow:hidden;box-shadow:inset 0 0 0 1px var(--line)}
+.q-table div{display:flex;justify-content:space-between;padding:10px 14px}
+.q-table div.alt{background:var(--cream)}
+.q-table b{font-family:"Fraunces",serif;font-weight:500;color:var(--navy);font-size:1rem}
+.q-note{display:block;color:var(--muted);font-size:.76rem}
+.q-ctas{display:flex;gap:14px;align-items:center;margin-top:14px}
+.q-btn{background:var(--sun);color:#fff;font-weight:700;font-size:.82rem;padding:9px 16px;border-radius:999px}
+.q-link{font-weight:700;font-size:.82rem;color:var(--navy)}
+@media(max-width:960px){.iq{grid-template-columns:1fr;padding:30px 22px;gap:34px}.mail{transform:none}}
+
+/* compact industry tiles */
+.itiles{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.itile{display:flex;align-items:center;gap:14px;padding:16px 18px;border-radius:16px;background:#fff;box-shadow:inset 0 0 0 1px var(--line);transition:box-shadow .25s,transform .25s,background .25s}
+.itile:hover{transform:translateY(-2px);box-shadow:var(--sh-2),inset 0 0 0 1px #F0D2A6;background:#FFFCF7}
+.ii{flex:none;width:38px;height:38px;border-radius:11px;display:grid;place-items:center;color:var(--coral);background:linear-gradient(180deg,#FFF8EE,#FCEBD6);box-shadow:inset 0 0 0 1px #F6DDBA}
+.ii svg{width:19px;height:19px}
+.it{min-width:0;flex:1}
+.it b{display:block;font-size:.92rem;color:var(--navy)}
+.it small{display:block;font-size:.78rem;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ia{color:var(--soft);transition:transform .25s,color .25s}
+.itile:hover .ia{color:var(--coral);transform:translateX(3px)}
+@media(max-width:960px){.itiles{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.itiles{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -610,16 +660,18 @@ h2{font-size:clamp(1.8rem,3.1vw,2.55rem)}
       </div>
       <a href="surveyors.html" class="btn btn-navy">Surveyor campaigns <span class="arr">→</span></a>
     </div>
+    <div class="sp-panel reveal">
     <div class="grid-3 sp-grid">
-      <div class="card tilt reveal sv"><div class="sv-top"><span class="tag">Level 2</span><span class="sv-n">01</span></div><h3>Level 2 surveys</h3><p>Formerly the HomeBuyer Report. The most requested survey and the quickest to revive.</p><div class="mini"><i>Hi Mark, are you still buying in Leeds? We can survey this week.</i></div></div>
-      <div class="card tilt reveal d1 sv"><div class="sv-top"><span class="tag">Level 2 + valuation</span><span class="sv-n">02</span></div><h3>With valuation</h3><p>Buyers who want reassurance on price, often after a down valuation elsewhere.</p><div class="mini"><i>Hi Priya, would a survey with valuation help before you commit?</i></div></div>
-      <div class="card tilt reveal d2 sv"><div class="sv-top"><span class="tag">Level 3</span><span class="sv-n">03</span></div><h3>Building surveys</h3><p>Older, larger or altered homes. Higher fees, and buyers who need guidance on which level fits.</p><div class="mini"><i>Hi Tom, for a 1930s semi a Level 3 is worth it. Want a slot?</i></div></div>
+      <div class="card sv"><div class="sv-top"><span class="tag">Level 2</span><span class="sv-n">01</span></div><h3>Level 2 surveys</h3><p>Formerly the HomeBuyer Report. The most requested survey and the quickest to revive.</p><div class="mini"><i>Hi Mark, are you still buying in Leeds? We can survey this week.</i></div></div>
+      <div class="card sv"><div class="sv-top"><span class="tag">Level 2 + valuation</span><span class="sv-n">02</span></div><h3>With valuation</h3><p>Buyers who want reassurance on price, often after a down valuation elsewhere.</p><div class="mini"><i>Hi Priya, would a survey with valuation help before you commit?</i></div></div>
+      <div class="card sv"><div class="sv-top"><span class="tag">Level 3</span><span class="sv-n">03</span></div><h3>Building surveys</h3><p>Older, larger or altered homes. Higher fees, and buyers who need guidance on which level fits.</p><div class="mini"><i>Hi Tom, for a 1930s semi a Level 3 is worth it. Want a slot?</i></div></div>
     </div>
-    <div class="sp-facts reveal">
+    <div class="sp-facts">
       <div><b>Pay per booked survey</b><span>Not per text, not per lead</span></div>
       <div><b>Live within 7 days</b><span>Signed to first texts out</span></div>
       <div><b>Bought &amp; website leads</b><span>Quote-site leads checked first</span></div>
       <div><b>Your firm's name</b><span>Every message checked by a person</span></div>
+    </div>
     </div>
   </div>
 </section>
@@ -755,15 +807,15 @@ h2{font-size:clamp(1.8rem,3.1vw,2.55rem)}
       </div>
       <a href="industries.html" class="btn btn-ghost">See every industry <span class="arr">→</span></a>
     </div>
-    <div class="grid-4 ind-grid">
-      <a href="surveyors.html" class="card tilt reveal"><div class="icon"><svg><use href="#i-survey"/></svg></div><span class="tag">Home surveying</span><h3>Level 2, Level 3 &amp; valuations</h3><p>Turn quote requests and fall-throughs into booked surveys.</p><span class="more">Explore <span>→</span></span></a>
-      <a href="industries.html#removals" class="card tilt reveal d1"><div class="icon"><svg><use href="#i-truck"/></svg></div><span class="tag">Removals</span><h3>Home removals &amp; storage</h3><p>Quotes go cold while sales stall. Be there when they move.</p><span class="more">Explore <span>→</span></span></a>
-      <a href="industries.html#home" class="card tilt reveal"><div class="icon"><svg><use href="#i-house"/></svg></div><span class="tag">Home improvement</span><h3>Kitchens, windows, extensions</h3><p>Unsold quotes are your biggest untapped asset.</p><span class="more">Explore <span>→</span></span></a>
-      <a href="industries.html#solar" class="card tilt reveal d1"><div class="icon"><svg><use href="#i-sun"/></svg></div><span class="tag">Energy</span><h3>Solar, batteries &amp; heat pumps</h3><p>New prices and grants give old leads a fresh reason to talk.</p><span class="more">Explore <span>→</span></span></a>
-      <a href="industries.html#dental" class="card tilt reveal d2"><div class="icon"><svg><use href="#i-tooth"/></svg></div><span class="tag">Dental</span><h3>Implants, Invisalign, cosmetic</h3><p>Turn "I'll think about it" into booked treatment.</p><span class="more">Explore <span>→</span></span></a>
-      <a href="industries.html#aesthetics" class="card tilt reveal"><div class="icon"><svg><use href="#i-spark"/></svg></div><span class="tag">Aesthetics</span><h3>Clinics &amp; cosmetic surgery</h3><p>Re-engage past enquiries and lapsed clients.</p><span class="more">Explore <span>→</span></span></a>
-      <a href="industries.html#auto" class="card tilt reveal d1"><div class="icon"><svg><use href="#i-car"/></svg></div><span class="tag">Automotive</span><h3>Car sales &amp; finance</h3><p>Bring test-drive enquiries back to the forecourt.</p><span class="more">Explore <span>→</span></span></a>
-      <a href="industries.html#property" class="card tilt reveal d2"><div class="icon"><svg><use href="#i-key"/></svg></div><span class="tag">Property</span><h3>Estate &amp; letting agents</h3><p>Valuations that never listed, landlords who never signed.</p><span class="more">Explore <span>→</span></span></a>
+    <div class="itiles reveal">
+      <a href="surveyors.html" class="itile"><span class="ii"><svg><use href="#i-survey"/></svg></span><span class="it"><b>Home surveying</b><small>Level 2, Level 3 &amp; valuations</small></span><span class="ia">→</span></a>
+      <a href="industries.html#removals" class="itile"><span class="ii"><svg><use href="#i-truck"/></svg></span><span class="it"><b>Removals</b><small>Home removals &amp; storage</small></span><span class="ia">→</span></a>
+      <a href="industries.html#home" class="itile"><span class="ii"><svg><use href="#i-house"/></svg></span><span class="it"><b>Home improvement</b><small>Kitchens, windows, extensions</small></span><span class="ia">→</span></a>
+      <a href="industries.html#solar" class="itile"><span class="ii"><svg><use href="#i-sun"/></svg></span><span class="it"><b>Energy</b><small>Solar, batteries &amp; heat pumps</small></span><span class="ia">→</span></a>
+      <a href="industries.html#dental" class="itile"><span class="ii"><svg><use href="#i-tooth"/></svg></span><span class="it"><b>Dental</b><small>Implants, Invisalign, cosmetic</small></span><span class="ia">→</span></a>
+      <a href="industries.html#aesthetics" class="itile"><span class="ii"><svg><use href="#i-spark"/></svg></span><span class="it"><b>Aesthetics</b><small>Clinics &amp; cosmetic surgery</small></span><span class="ia">→</span></a>
+      <a href="industries.html#auto" class="itile"><span class="ii"><svg><use href="#i-car"/></svg></span><span class="it"><b>Automotive</b><small>Car sales &amp; finance</small></span><span class="ia">→</span></a>
+      <a href="industries.html#property" class="itile"><span class="ii"><svg><use href="#i-key"/></svg></span><span class="it"><b>Property</b><small>Estate &amp; letting agents</small></span><span class="ia">→</span></a>
     </div>
   </div>
 </section>
@@ -793,6 +845,42 @@ h2{font-size:clamp(1.8rem,3.1vw,2.55rem)}
   </div>
 </section>
 
+<!-- ================= INSTANT QUOTES ================= -->
+<section id="quotes" style="padding-top:0">
+  <div class="wrap">
+    <div class="iq reveal">
+      <div class="iq-copy">
+        <span class="kicker">Add-on · Instant quote emails</span>
+        <h2 style="margin:14px 0 16px">New enquiries, quoted in under a minute</h2>
+        <p class="lead" style="font-size:1.04rem">The first firm to reply usually wins the job. When an enquiry comes in, we send an indicative quote by email straight away, based on the details the customer gave you: the survey level, property value and location. They can then book, ask a question or call you to confirm.</p>
+        <ul class="iq-list">
+          <li>Works for Level 2, Level 2 with valuation, Level 3 or any service you quote for</li>
+          <li>Sent from your own email address, in your branding</li>
+          <li>Gentle follow-ups if they go quiet, then handed to SMS revival later</li>
+          <li>Clearly labelled as an indicative quote, confirmed by your team</li>
+        </ul>
+      </div>
+      <div class="mail" aria-hidden="true">
+        <div class="mail-bar"><i></i><i></i><i></i><span>Inbox</span><em>Just now</em></div>
+        <div class="mail-head">
+          <div class="mail-from"><span class="mf-av">NS</span><div><b>Northfield Surveyors</b><small>quotes@northfieldsurveyors.co.uk</small></div></div>
+          <div class="mail-sub">Your survey quote for 14 Elm Road, Leeds</div>
+        </div>
+        <div class="mail-body">
+          <p>Hi Sarah, thanks for your enquiry. Based on the details you gave us, here's your indicative quote:</p>
+          <div class="q-table">
+            <div><span>Level 2 survey</span><b>£495</b></div>
+            <div class="alt"><span>Level 2 with valuation</span><b>£645</b></div>
+            <div><span>Level 3 building survey</span><b>£895</b></div>
+          </div>
+          <small class="q-note">Indicative quote based on a property value of £275,000. We'll confirm the final price before booking.</small>
+          <div class="q-ctas"><span class="q-btn">Book my survey</span><span class="q-link">Ask a question</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- ================= PRICING ================= -->
 <section id="pricing" class="white">
   <div class="wrap">
@@ -810,7 +898,7 @@ h2{font-size:clamp(1.8rem,3.1vw,2.55rem)}
         <h3>Ongoing partnership</h3>
         <div class="price">Monthly</div>
         <div class="sub">For businesses with a steady flow of new enquiries</div>
-        <ul><li>Everything in pay per appointment</li><li>Monthly revival of new cold leads</li><li>Instant replies to new enquiries</li><li>Past-customer win-back campaigns</li><li>Optional human callback add-on</li></ul>
+        <ul><li>Everything in pay per appointment</li><li>Monthly revival of new cold leads</li><li>Instant quote emails for new enquiries</li><li>Past-customer win-back campaigns</li><li>Optional human callback add-on</li></ul>
         <a href="#audit" class="btn btn-ghost" style="width:100%">Talk to us</a>
       </div>
     </div>
